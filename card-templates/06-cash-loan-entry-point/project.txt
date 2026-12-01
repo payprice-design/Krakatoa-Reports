@@ -1,0 +1,11 @@
+TITLE: Cash Loan Entry Point
+TEAM: Steven Joan
+TEAM AVATAR: Joan.png
+IMAGE: cash-loan.png
+VIDEO:
+DESCRIPTION: Explored permanent in-app entry points for Cash Loan for non-PayLater users, backed by a benchmark of 13 competitor payment screens and 8 Indonesian fintech apps.
+IMPACT: • Found [[12 of 13]] competitors keep Cash Loan out of payment screens, which redirected placement to Account, homepage and post-payment
+• Targets a funnel where non-PayLater approval is only [[5%]] (vs 50%), tied to an estimated IDR 400–800Mn commission
+START DATE: Sep – Nov 2026
+LAUNCH DATE: Exploration
+END DATE:

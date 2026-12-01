@@ -41,4 +41,8 @@ ADDING A NEW CARD
 NOTES
 -----
 - Multiple team members: list several avatars; they overlap on the card.
+- IMPACT chips: wrap values in [[ ]] (e.g. [[40.6k]]) to chip exactly those.
+  Without [[ ]], metrics like +141% / 92% / >20 are detected automatically.
+- Placeholder thumbnails: render _template/thumbnail-placeholder.html?title=...
+  at 1600x900 (headless Chrome screenshot) and save it as the card's IMAGE.
 - The ▲ symbol and — em dash in IMPACT are literal characters, keep as-is.

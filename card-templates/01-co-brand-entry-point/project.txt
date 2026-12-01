@@ -1,0 +1,11 @@
+TITLE: Co-Brand Entry Point
+TEAM: Steven Joan
+TEAM AVATAR: Joan.png
+IMAGE: co-brand.png
+VIDEO:
+DESCRIPTION: Designed every touchpoint for the Blibli Tiket x BCA co-brand card, from homepage popup, banners and search to payment-page nudges with "2x points" and benefit details.
+IMPACT: • Shipped across ~[[12]] surfaces behind a master switch, so it can be rolled out without an app release
+• Performance data: coming soon
+START DATE: Aug 2026
+LAUNCH DATE: Oct 2026
+END DATE:

@@ -1,0 +1,38 @@
+<!doctype html>
+<!-- Reusable 16:9 thumbnail placeholder. Render with ?title=... via
+     scripts/make-placeholder.sh, which screenshots it at 1600x900. -->
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; width: 1600px; height: 900px; }
+  body {
+    display: flex; align-items: center; justify-content: center;
+    background: radial-gradient(120% 90% at 50% 40%, #26262b 0%, #161618 70%);
+    font-family: -apple-system, "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+    position: relative; overflow: hidden;
+  }
+  body::before {
+    content: ""; position: absolute; inset: 0;
+    background-image: radial-gradient(#3a3a42 1.5px, transparent 1.5px);
+    background-size: 34px 34px; opacity: .6;
+  }
+  h1 {
+    position: relative; margin: 0; padding: 0 160px; text-align: center;
+    color: #fff; font-size: 88px; font-weight: 600; letter-spacing: -2px; line-height: 1.1;
+  }
+  span {
+    position: absolute; bottom: 64px; left: 0; right: 0; text-align: center;
+    color: rgba(255,255,255,.35); font-size: 26px; letter-spacing: 6px; text-transform: uppercase;
+  }
+</style>
+</head>
+<body>
+  <h1 id="t">Project title</h1>
+  <span>Thumbnail coming soon</span>
+  <script>
+    const t = new URLSearchParams(location.search).get('title');
+    if (t) document.getElementById('t').textContent = t;
+  </script>
+</body>
+</html>

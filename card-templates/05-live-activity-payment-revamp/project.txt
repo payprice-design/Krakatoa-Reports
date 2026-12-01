@@ -1,0 +1,11 @@
+TITLE: Live Activity Payment Revamp
+TEAM: Steven Joan
+TEAM AVATAR: Joan.png
+IMAGE: live-activity.png
+VIDEO:
+DESCRIPTION: Redesigned the iOS Lock Screen and Dynamic Island payment reminder as one template for pending, paid and expired states, extended to Downpay and Flexible Payment installments.
+IMPACT: • Builds on a channel proven to lift purchase among returning users by [[+1.57%]] and checkout by [[+1.05%]]
+• Brings the reminder to installment payments, where a missed due date cancels the booking
+START DATE: May 2026
+LAUNCH DATE: 2026 (TBC)
+END DATE:

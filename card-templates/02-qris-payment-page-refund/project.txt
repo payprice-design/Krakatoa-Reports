@@ -1,0 +1,11 @@
+TITLE: QRIS Payment Page & Refund
+TEAM: Steven Joan
+TEAM AVATAR: Joan.png
+IMAGE: qris.png
+VIDEO:
+DESCRIPTION: Designed QRIS as a new payment method for every vertical and platform: the payment list, a QR instruction page (countdown, download QR, "I've already paid" check) and a refund flow that shows where money returns.
+IMPACT: • QRIS reached [[~12%]] of all purchases within 2 months: 67.7k (Aug) → 214.9k (Oct) transactions/month
+• Overtook credit card in Oct and became the #2 consumer payment method after VA BCA
+START DATE: Q2 2026
+LAUNCH DATE: Aug 2026
+END DATE:

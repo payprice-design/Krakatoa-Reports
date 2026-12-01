@@ -170,9 +170,14 @@ function DecryptedText({ text, className }: { text: string; className?: string }
   )
 }
 
+// Explicit chip markup: "[[40.6k]]". When an impact uses it, only the marked
+// values are chipped; otherwise METRIC_RE auto-detects as before.
+const MARKED_RE = /\[\[(.+?)\]\]/g
+
 function highlightMetrics(text: string) {
+  const re = text.includes('[[') ? MARKED_RE : METRIC_RE
   // String.split with one capturing group interleaves matches at odd indices.
-  return text.split(METRIC_RE).map((part, i) => {
+  return text.split(re).map((part, i) => {
     if (!part) return null
     if (i % 2 === 0) return part
     const down = /[▼<]/.test(part) || /^\s*-/.test(part)

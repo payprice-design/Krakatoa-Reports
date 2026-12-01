@@ -1,0 +1,11 @@
+TITLE: Convenience Fee Config
+TEAM: Steven Joan
+TEAM AVATAR: Joan.png
+IMAGE: convenience-fee.png
+VIDEO:
+DESCRIPTION: Designed how convenience fees appear in price details for 6 verticals on mobile and desktop, including combined vs dedicated fee lines.
+IMPACT: • Recovers MDR of about [[1–1.5%]] per transaction and partner fees of [[2–6%]] that tiket used to absorb
+• Scaled to the configurable fee engine with zero new payment-page design
+START DATE: Q1 2026
+LAUNCH DATE: Live (configurable fee in QA)
+END DATE:

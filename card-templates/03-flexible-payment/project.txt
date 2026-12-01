@@ -1,0 +1,11 @@
+TITLE: Flexible Payment
+TEAM: Steven Joan
+TEAM AVATAR: Joan.png
+IMAGE: flexible-payment.png
+VIDEO:
+DESCRIPTION: Designed "book now, pay later" for hotels: users lock a room with IDR 0 upfront and pay before free cancellation ends. Covered the payment page, success page, e-receipt, reminders and homepage "continue payment".
+IMPACT: • A/B test hypothesis proved; the "fee added to final payment" variant won and was rolled out
+• 0 → [[40.6k]] bookings/month in 3 months, about [[5.5%]] of all hotel bookings (Oct 2026)
+START DATE: Q4 2025 – Q1 2026
+LAUNCH DATE: Jul 2026
+END DATE:
